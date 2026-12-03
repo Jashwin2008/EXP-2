@@ -80,8 +80,8 @@ Perform the open circuit test and the load test in the Virtual Lab (IIT Roorkee)
 ## TABULATION
 
 ### A. Open circuit test
+<img width="269" height="255" alt="{75B8B551-5E8B-4C8E-98DA-36553A8041BF}" src="https://github.com/user-attachments/assets/8121b0ba-6df1-486d-8978-5a71745b2550" />
 
-<img width="627" height="362" alt="{898C2A65-C735-49B5-BCFE-AE3178838337}" src="https://github.com/user-attachments/assets/ed2bb0b3-8b1f-4ad6-9edc-8545173ab295" />
 
 
 ### B. Load test
